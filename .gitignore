@@ -1,0 +1,27 @@
+# Secret keys — NEVER upload this
+.env
+
+# Virtual environment — too large, others recreate it
+venv/
+
+# Python auto-generated files — not needed
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Django local database — each person has their own
+db.sqlite3
+
+# VS Code settings — personal to your computer
+.vscode/
+
+# Windows system files
+Thumbs.db
+desktop.ini
+
+# Mac system files
+.DS_Store
+
+# Test cache
+.pytest_cache/
